@@ -1,4 +1,4 @@
-# restaurante-stock-bot
+# restaurante-stock
 
 Leitura de QR Codes de cupons fiscais pela webcam e consulta dos produtos de
 uma NFC-e.
